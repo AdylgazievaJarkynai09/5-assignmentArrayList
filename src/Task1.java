@@ -16,6 +16,7 @@ public class Task1 {
                 res.add(num);
             }
         }
-        System.out.println(res);
+
+
     }
 }
