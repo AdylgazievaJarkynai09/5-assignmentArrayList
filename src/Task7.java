@@ -1,4 +1,23 @@
-package PACKAGE_NAME;
-
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Scanner;
 public class Task7 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        int n = input.nextInt();
+
+        ArrayList<Integer> res = new ArrayList<>();
+
+        for (int i=0; i<n; i++) {
+            int nums = input.nextInt();
+            if (!res.contains(nums)) {
+                res.add(nums);
+            }
+        }
+        for (int num : res) {
+            System.out.print(num + " ");
+        }
+
+
+    }
 }
