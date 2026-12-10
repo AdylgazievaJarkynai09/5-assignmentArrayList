@@ -1,149 +1,274 @@
-Java ArrayList & Collections Practice
+# Java ArrayList & Collections Practice
 
+A collection of 15 algorithmic problems solved in Java, focusing on `ArrayList`, `Collections`, sorting, filtering, and data manipulation.
 
+## Tasks Overview
 
-A structured collection of 15 algorithmic and data-processing tasks implemented in Java. The repository focuses on practical usage of the Java Collections Framework (ArrayList, LinkedHashSet), custom comparators, in-place transformations, and efficient I/O handling for larger constraints.
+| # | Problem | Description | File |
+| :- | :--- | :--- | :--- |
+| 01 | **Replace Negatives** | Read \(n\) integers into a list, replace negative values with `0`, and print the result. | [`Task01.java`](src/Task01.java) |
+| 02 | **Count Words Starting with 'A'** | Read \(n\) words into a list and count how many begin with uppercase `'A'`. | [`Task02.java`](src/Task02.java) |
+| 03 | **Merge Two Lists** | Read two integer lists of sizes \(n\) and \(m\), append the second to the first, and print. | [`Task03.java`](src/Task03.java) |
+| 04 | **Count & Sum Negatives** | Count negative numbers in a sequence of \(n\) real numbers and print their sum (`%.2f`). | [`Task04.java`](src/Task04.java) |
+| 05 | **Cyclic Right Shift** | Shift elements of an integer list one position to the right. | [`Task05.java`](src/Task05.java) |
+| 06 | **Reverse Sequence** | Read \(n\) integers and print them in reverse order. | [`Task06.java`](src/Task06.java) |
+| 07 | **Remove Duplicates** | Remove duplicate integers from a list while preserving their original order. | [`Task07.java`](src/Task07.java) |
+| 08 | **Restore Original Array** | Restore original values after each element was increased by the array's minimum. | [`Task08.java`](src/Task08.java) |
+| 09 | **Filter & Reverse Until Zero** | Read integers until `0`, drop negative values, and print remaining numbers in reverse. | [`Task09.java`](src/Task09.java) |
+| 10 | **Filter Short Words & Sort** | Remove words shorter than 4 characters and print the rest sorted alphabetically. | [`Task10.java`](src/Task10.java) |
+| 11 | **Sort Single Line** | Read a single line of up to \(10^5\) integers and sort them in non-decreasing order. | [`Task11.java`](src/Task11.java) |
+| 12 | **Odd Ascending, Even Descending** | Arrange \(n\) integers with odd numbers first (ascending), followed by even (descending). | [`Task12.java`](src/Task12.java) |
+| 13 | **Alternating Inward Reorder** | Place the smallest element first, next smallest last, and alternate inward. | [`Task13.java`](src/Task13.java) |
+| 14 | **Sort Uppercase Words** | Read \(n\) uppercase words and print them sorted lexicographically one per line. | [`Task14.java`](src/Task14.java) |
+| 15 | **Closest Points** | Find two points among \(n \le 10^5\) coordinates with minimum distance and print their 1-based indices. | [`Task15.java`](src/Task15.java) |
 
-Table of Contents
+---
 
-• Repository Structure
-• Topics & Concepts
-• Problem Set
-	• Part I. Basic List Operations
-	• Part II. Filtering & Transformations
-	• Part III. Sorting & Algorithmic Problems
-• How to Build and Run
+## Sample Inputs & Outputs
 
-Repository Structure
+<details>
+<summary><b>01. Replace Negatives</b></summary>
 
-Показать код
-Скачать диаграмму в формате SVG
+**Input**
+```text
+5
+4 -2 7 -9 1
+```
+**Output**
+```text
+4 0 7 0 1
+```
+</details>
 
-Topics & Concepts
+<details>
+<summary><b>02. Count Words Starting with 'A'</b></summary>
 
-• Collections API: ArrayList, LinkedHashSet, Collections.sort(), Collections.reverse(), Collections.rotate().
-• Custom Ordering: Implementing Comparator logic for multi-criteria sorting (parity + direction) and coordinate pair sorting.
-• Complexity & Constraints: Handling inputs up to 10⁵ elements in \(O(n \log n)\) time without integer overflow (long).
-• Standard & Fast I/O: Scanner for simple interactive inputs; BufferedReader + StringTokenizer for high-throughput inputs.
+**Input**
+```text
+4
+Apple Banana Apricot Cherry
+```
+**Output**
+```text
+2
+```
+</details>
 
-Problem Set
+<details>
+<summary><b>03. Merge Two Lists</b></summary>
 
+**Input**
+```text
+3 2
+5 3 8
+7 6
+```
+**Output**
+```text
+5 3 8 7 6
+```
+</details>
 
-Part I. Basic List Operations
+<details>
+<summary><b>04. Count & Sum Negatives</b></summary>
 
+**Input**
+```text
+5
+6 -7.5 2.1 -2.0 0
+```
+**Output**
+```text
+2 -9.50
+```
+</details>
 
-01. Replace Negatives
+<details>
+<summary><b>05. Cyclic Right Shift</b></summary>
 
-Read n (1 ≤ n ≤ 100) integers into a list, replace all negative numbers with 0, and print the updated sequence.
-• Complexity: O(n) time, O(n) space
-• Example: 4 -2 7 -9 1 → 4 0 7 0 1
+**Input**
+```text
+4
+1 2 3 4
+```
+**Output**
+```text
+4 1 2 3
+```
+</details>
 
-02. Count Words Starting with 'A'
+<details>
+<summary><b>06. Reverse Sequence</b></summary>
 
-Read n (1 ≤ n ≤ 100) words into a list and count how many begin with the uppercase character 'A'.
-• Complexity: O(n) time, O(n) space
-• Example: Apple Banana Apricot Cherry → 2
+**Input**
+```text
+7
+2 4 1 3 5 3 1
+```
+**Output**
+```text
+1 3 5 3 1 4 2
+```
+</details>
 
-03. Merge Two Lists
+<details>
+<summary><b>07. Remove Duplicates</b></summary>
 
-Read two sizes n, m (1 ≤ n, m ≤ 50) followed by two lists of integers, append the second list to the first (addAll), and print the combined result.
-• Complexity: O(n + m) time, O(n + m) space
-• Example: [5, 3, 8] + [7, 6] → 5 3 8 7 6
+**Input**
+```text
+7
+4 2 7 2 4 9 1
+```
+**Output**
+```text
+4 2 7 9 1
+```
+</details>
 
-04. Count and Sum Negatives
+<details>
+<summary><b>08. Restore Original Array</b></summary>
 
-Process n (n ≤ 100) real numbers, counting negative values and computing their sum formatted to two decimal places (%.2f).
-• Complexity: O(n) time, O(1) auxiliary space
-• Example: 6 -7.5 2.1 -2.0 0 → 2 -9.50
+**Input**
+```text
+7
+1 7 -1 -4 2 1 2
+```
+**Output**
+```text
+3 9 1 -2 4 3 4
+```
+</details>
 
-05. Cyclic Right Shift
+<details>
+<summary><b>09. Filter & Reverse Until Zero</b></summary>
 
-Cyclically shift the elements of an integer list of size n (n ≤ 100) one position to the right so the last element becomes the first.
-• Complexity: O(n) time, O(n) space
-• Example: 1 2 3 4 → 4 1 2 3
+**Input**
+```text
+5 -3 8 -1 12 0
+```
+**Output**
+```text
+12 8 5
+```
+</details>
 
-Part II. Filtering & Transformations
+<details>
+<summary><b>10. Filter Short Words & Sort</b></summary>
 
+**Input**
+```text
+5
+cat apple dog banana ant
+```
+**Output**
+```text
+apple banana
+```
+</details>
 
-06. Reverse Sequence
+<details>
+<summary><b>11. Sort Single Line</b></summary>
 
-Read n (0 < n < 100) integers and output them in reverse order separated by spaces.
-• Complexity: O(n) time, O(n) space
-• Example: 2 4 1 3 5 3 1 → 1 3 5 3 1 4 2
+**Input**
+```text
+4 1 4 8 6 6 5
+```
+**Output**
+```text
+1 4 4 5 6 6 8
+```
+</details>
 
-07. Remove Duplicates
+<details>
+<summary><b>12. Odd Ascending, Even Descending</b></summary>
 
-Remove duplicate integers from a dynamically sized list of n elements while preserving the order of first appearance.
-• Complexity: O(n) average time using LinkedHashSet
-• Example: 4 2 7 2 4 9 1 → 4 2 7 9 1
+**Input**
+```text
+7
+9 2 3 -6 -5 4 7
+```
+**Output**
+```text
+-5 3 7 9 4 2 -6
+```
+</details>
 
-08. Restore Original Array
+<details>
+<summary><b>13. Alternating Inward Reorder</b></summary>
 
-Given n (n ≤ 100) integers where each value was previously incremented by the original array's minimum element, reconstruct the original array.
-• Key Idea: Since \(\min(\text{modified}) = 2 \cdot \min(\text{original})\), subtract \(\min(\text{modified}) / 2\) from every element.
-• Example: 1 7 -1 -4 2 1 2 → 3 9 1 -2 4 3 4
+**Input**
+```text
+5
+1 2 3 4 5
+```
+**Output**
+```text
+1 3 5 4 2
+```
+</details>
 
-09. Filter and Reverse Until Zero
+<details>
+<summary><b>14. Sort Uppercase Words</b></summary>
 
-Read integers from standard input until 0 is encountered (excluding 0), discard all negative values, and print the remaining positive integers in reverse order.
-• Complexity: O(n) time, O(n) space
-• Example: 5 -3 8 -1 12 0 → 12 8 5
+**Input**
+```text
+3
+AB
+A
+AA
+```
+**Output**
+```text
+A
+AA
+AB
+```
+</details>
 
-10. Filter Short Words and Sort
+<details>
+<summary><b>15. Closest Points</b></summary>
 
-Read n words, remove all words with length < 4, and print the remaining words sorted alphabetically.
-• Complexity: \(O(n \log n)\) time
-• Example: cat apple dog banana ant → apple banana
+**Input**
+```text
+5
+10 3 6 2 5
+```
+**Output**
+```text
+1
+2 4
+```
+</details>
 
-Part III. Sorting & Algorithmic Problems
+---
 
+## Project Structure
 
-11. Sort Single Line of Integers
+```text
+├── src/
+│   ├── Task01.java
+│   ├── Task02.java
+│   ├── ...
+│   └── Task15.java
+└── README.md
+```
 
-Read a single line containing up to 10⁵ integers and sort them in non-decreasing order.
-• Complexity: \(O(n \log n)\) time
-• Example: 4 1 4 8 6 6 5 → 1 4 4 5 6 6 8
+## Getting Started
 
-12. Odd Ascending, Even Descending
+### Prerequisites
+- Java Development Kit (JDK) 8 or higher
 
-Arrange n (1 ≤ n ≤ 1000) integers so all odd numbers appear first in ascending order, followed by all even numbers in descending order.
-• Complexity: \(O(n \log n)\) time
-• Example: 9 2 3 -6 -5 4 7 → -5 3 7 9 4 2 -6
+### Compilation & Execution
 
-13. Alternating Inward Reorder
+```bash
+# Clone the repository
+git clone https://github.com
+cd repository-name
 
-Reorder n (1 ≤ n ≤ 30000) integers by placing the smallest element at index 0, the next smallest at index n - 1, and alternating inward toward the center.
-• Complexity: \(O(n \log n)\) time, O(n) space
-• Example: 1 2 3 4 5 → 1 3 5 4 2
+# Compile a task
+javac src/Task01.java
 
-14. Sort Uppercase Words
+# Run the compiled class
+java -cp src Task01
+```
 
-Read n (1 ≤ n ≤ 100) uppercase strings (up to 100 characters each), sort them lexicographically, and print one word per line.
-• Complexity: \(O(n \log n)\) comparisons
-• Example: AB, A, AA → A, AA, AB
-
-15. Closest Points on a Number Line
-
-Given n (2 ≤ n ≤ 10⁵) distinct integer coordinates (\(\vert{}x_i\vert{} \le 10^9\)), find a pair with the minimum absolute distance \(\vert{}x_i - x_j\vert{}\) and output the distance along with their 1-based original indices.
-• Complexity: \(O(n \log n)\) time using long pairs [coordinate, index]
-• Example: 10 3 6 2 5 → Distance: 1, Indices: 2 4
-
-How to Build and Run
-
-
-Requirements
-
-• Java Development Kit (JDK): Version 8 or higher (JDK 17+ recommended)
-
-Steps
-
-1. Clone the repository:bash
-git clone https://github.com/<username>/<repository-name>.git
-cd <repository-name>
-Используйте код с осторожностью.
-2. Compile a solution:bash
-javac src/Task15.java
-Используйте код с осторожностью.
-3. Run the program:bash
-java -cp src Task15
-Используйте код с осторожностью.
